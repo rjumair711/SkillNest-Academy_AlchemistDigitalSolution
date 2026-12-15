@@ -24,7 +24,7 @@ Every seeded account uses the password **`SkillNest@2026`**. The sign-in page al
 | Admin dashboard | Course & lesson builder |
 |---|---|
 | ![Admin dashboard](docs/screenshots/admin-dashboard.jpg) | ![Course and lesson builder](docs/screenshots/course-builder.jpg) |
-| **Student video player** (course player, shown in the builder's student preview) | **Messaging inbox** |
+| **Student video player** | **Messaging inbox** |
 | ![Student video player](docs/screenshots/student-player.jpg) | ![Messaging inbox](docs/screenshots/messaging-inbox.jpg) |
 
 ## Features
