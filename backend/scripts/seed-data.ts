@@ -32,13 +32,10 @@ export const daysFromNow = (d: number, hour = 10, minute = 0) => {
 const dayISO = (d: number) => daysFromNow(d).slice(0, 10);
 const hoursAgo = (h: number) => new Date(NOW.getTime() - h * 3600_000).toISOString();
 
-/** Short, openly licensed sample clips (Google's public test bucket) so seeded lessons play real video. */
+/** Short public-domain (CC0) sample clips from MDN so seeded lessons play real video. Replace them with real lessons in the builder. */
 const SAMPLE_VIDEOS = [
-  'https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4',
-  'https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4',
-  'https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerFun.mp4',
-  'https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerJoyrides.mp4',
-  'https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerMeltdowns.mp4',
+  'https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4',
+  'https://interactive-examples.mdn.mozilla.net/media/cc0-videos/friday.mp4',
 ];
 
 let lessonSeq = 0;

@@ -4,9 +4,10 @@ SkillNest replaces the WhatsApp groups and spreadsheets a training academy runs 
 
 | | |
 |---|---|
-| **Live app** | `https://<your-app>.vercel.app` ← _add after deploying_ |
-| **API** | `https://<your-api>.onrender.com/api/health` ← _add after deploying_ |
-| **Certificate check** | `https://<your-app>.vercel.app/verify/SN-CERT-PY01-7K4Q` |
+| **Live app** | https://skill-nest-academy-alchemist-digita.vercel.app |
+| **API** | https://skillnest-academy.onrender.com/api/health (free Render instance: the first request after it sleeps can take up to a minute) |
+| **Certificate check** | https://skill-nest-academy-alchemist-digita.vercel.app/verify/SN-CERT-PY01-7K4Q |
+| **Repository** | https://github.com/rjumair711/SkillNest-Academy_AlchemistDigitalSolution |
 
 ## Test login credentials
 
@@ -22,9 +23,9 @@ Every seeded account uses the password **`SkillNest@2026`**. The sign-in page al
 
 | Admin dashboard | Course & lesson builder |
 |---|---|
-| ![Admin dashboard](docs/screenshots/admin-dashboard.png) | ![Course and lesson builder](docs/screenshots/course-builder.png) |
-| **Student video player** | **Messaging inbox** |
-| ![Student video player](docs/screenshots/student-player.png) | ![Messaging inbox](docs/screenshots/messaging-inbox.png) |
+| ![Admin dashboard](docs/screenshots/admin-dashboard.jpg) | ![Course and lesson builder](docs/screenshots/course-builder.jpg) |
+| **Student video player** (course player, shown in the builder's student preview) | **Messaging inbox** |
+| ![Student video player](docs/screenshots/student-player.jpg) | ![Messaging inbox](docs/screenshots/messaging-inbox.jpg) |
 
 ## Features
 
@@ -129,7 +130,7 @@ _Railway works too: root directory `backend`, start command `npm start`, same va
 
 **Frontend on Vercel:** Import the repository, set **Root Directory** to `frontend` (framework: Vite), and add `VITE_API_URL` (the Render URL), `VITE_SUPABASE_URL` and `VITE_SUPABASE_ANON_KEY`. `vercel.json` handles SPA routing for deep links such as `/verify/:id`.
 
-**Afterwards:** add the Vercel URL to Supabase Auth's Site URL and Redirect URLs, run `npm run seed` once against the production database from your machine, and fill in the links at the top of this README.
+**Afterwards:** add the Vercel URL to Supabase Auth's Site URL and Redirect URLs, and run `npm run seed` once against the production database from your machine.
 
 > **Free-tier note:** Supabase's free plan caps uploads at 50 MB per file. Raise the global limit under Storage settings on a paid plan for longer lecture videos (the bucket allows up to 500 MB), or use unlisted YouTube/Vimeo links.
 
