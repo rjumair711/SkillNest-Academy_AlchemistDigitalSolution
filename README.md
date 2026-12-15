@@ -4,10 +4,24 @@ SkillNest replaces the WhatsApp groups and spreadsheets a training academy runs 
 
 | | |
 |---|---|
-| **Live app** | https://skill-nest-academy-alchemist-digita.vercel.app |
-| **API** | https://skillnest-academy.onrender.com/api/health (free Render instance: the first request after it sleeps can take up to a minute) |
-| **Certificate check** | https://skill-nest-academy-alchemist-digita.vercel.app/verify/SN-CERT-PY01-7K4Q |
-| **Repository** | https://github.com/rjumair711/SkillNest-Academy_AlchemistDigitalSolution |
+| **Live app (Vercel)** | [skill-nest-academy-alchemist-digita.vercel.app](https://skill-nest-academy-alchemist-digita.vercel.app) |
+| **API (Render)** | [skillnest-academy.onrender.com/api/health](https://skillnest-academy.onrender.com/api/health) (free instance: the first request after it sleeps can take up to a minute) |
+| **Public certificate check** | [/verify/SN-CERT-PY01-7K4Q](https://skill-nest-academy-alchemist-digita.vercel.app/verify/SN-CERT-PY01-7K4Q) |
+| **Repository** | [rjumair711/SkillNest-Academy_AlchemistDigitalSolution](https://github.com/rjumair711/SkillNest-Academy_AlchemistDigitalSolution) |
+
+## Submission checklist
+
+| Requirement | Where |
+|---|---|
+| Full-stack source: frontend, backend API | [`frontend/`](frontend), [`backend/`](backend) |
+| Supabase PostgreSQL schema | [`supabase/schema.sql`](supabase/schema.sql) |
+| Seed data script | [`backend/scripts/seed.ts`](backend/scripts/seed.ts) (`npm run seed`) |
+| No service_role keys or `.env` committed; clean env templates | [`backend/.env.example`](backend/.env.example), [`frontend/.env.example`](frontend/.env.example) |
+| Public repository ending in `_AlchemistDigitalSolution` | [SkillNest-Academy_AlchemistDigitalSolution](https://github.com/rjumair711/SkillNest-Academy_AlchemistDigitalSolution) |
+| Screenshots: admin dashboard, course & lesson builder, student video player, messaging inbox | [Screenshots](#screenshots) |
+| Test logins for Admin, Instructor and Student | [Test login credentials](#test-login-credentials) |
+| Live deployment link | [Live app](https://skill-nest-academy-alchemist-digita.vercel.app) |
+| Setup instructions | [Setup](#setup) and [Deployment](#deployment) |
 
 ## Test login credentials
 
