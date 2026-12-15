@@ -1,0 +1,24 @@
+# dependencies
+node_modules/
+
+# builds
+dist/
+*.tsbuildinfo
+
+# environment: never commit real keys (the .env.example files are committed)
+.env
+.env.*
+!.env.example
+*.local
+
+# Supabase CLI local state
+supabase/.temp/
+supabase/.branches/
+
+# logs & OS
+npm-debug.log*
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

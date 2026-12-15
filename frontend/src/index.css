@@ -1,0 +1,54 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+  body { @apply bg-canvas text-ink font-sans text-sm; font-feature-settings: 'cv11', 'ss01'; }
+  h1, h2, h3, h4 { @apply font-display tracking-tight text-ink; }
+  :focus-visible { outline: none; box-shadow: 0 0 0 3px rgba(85,70,232,.28); border-radius: 8px; }
+  .grid > * { min-width: 0; }
+  ::selection { background: #E7E4FD; }
+  * { scrollbar-width: thin; scrollbar-color: #D5D8E3 transparent; }
+}
+
+@layer components {
+  .card { @apply bg-white border border-line rounded-xl shadow-card; }
+  .card-pad { @apply p-5; }
+  .label { @apply block text-[13px] font-medium text-ink mb-1.5; }
+  .input {
+    @apply w-full h-10 rounded-lg border border-line bg-white px-3 text-sm text-ink placeholder:text-muted
+      transition-colors hover:border-[#D6D9E4] focus:border-primary focus:shadow-focus focus:outline-none
+      disabled:bg-canvas disabled:text-muted;
+  }
+  .input-error { @apply border-danger focus:border-danger focus:shadow-[0_0_0_3px_rgba(230,83,83,.15)]; }
+  textarea.input { @apply h-auto py-2.5 leading-relaxed; }
+  .section-title { @apply font-display text-[15px] font-bold text-ink; }
+  .subtle { @apply text-muted text-[13px]; }
+  .th { @apply px-3 first:pl-5 py-3 text-left text-xs font-semibold uppercase tracking-wide text-muted whitespace-nowrap; }
+  .td { @apply px-3 first:pl-5 py-3.5 align-middle; }
+  .chip { @apply inline-flex items-center gap-1.5 rounded-lg border border-line bg-white px-3 h-8 text-[13px] font-medium text-ink hover:bg-canvas transition-colors; }
+  .chip-active { @apply border-primary bg-primary-50 text-primary; }
+}
+
+@layer utilities {
+  .no-scrollbar::-webkit-scrollbar { display: none; }
+  .no-scrollbar { scrollbar-width: none; }
+}
+
+.prose-sn p { margin: 0 0 .6em; }
+.prose-sn ul { list-style: disc; padding-left: 1.25rem; margin: 0 0 .6em; }
+.prose-sn ol { list-style: decimal; padding-left: 1.25rem; margin: 0 0 .6em; }
+.prose-sn a { color: #5546E8; text-decoration: underline; }
+.prose-sn h3 { font-size: 15px; font-weight: 700; margin: .4em 0; }
+.prose-sn b, .prose-sn strong { font-weight: 600; }
+
+[contenteditable]:empty:before { content: attr(data-placeholder); color: #5F687D; pointer-events: none; }
+
+/* Receipts and certificates print on their own, outside the dialog chrome. */
+@media print {
+  @page { margin: 12mm; }
+  body:has(.print-area) #root, body:has(.print-area) .no-print { display: none !important; }
+  body:has(.print-area) .print-host, body:has(.print-area) .print-host > div, body:has(.print-area) .print-host > div > div { position: static; max-height: none; overflow: visible; box-shadow: none; animation: none; }
+  .print-area, .print-area * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+}
